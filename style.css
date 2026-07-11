@@ -1,0 +1,111 @@
+/* ===========================
+   Global Styles
+=========================== */
+
+body{
+    background:#f4f6f9;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* ===========================
+   Card
+=========================== */
+
+.card{
+    border:none;
+    border-radius:12px;
+}
+
+.card-header{
+    font-weight:bold;
+    font-size:20px;
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+.btn{
+    border-radius:8px;
+}
+
+/* ===========================
+   Forms
+=========================== */
+
+.form-control{
+    border-radius:8px;
+}
+
+textarea{
+    resize:none;
+}
+
+/* ===========================
+   Table
+=========================== */
+
+.table{
+    background:#ffffff;
+}
+
+.table thead th{
+    text-align:center;
+    vertical-align:middle;
+}
+
+.table td{
+    vertical-align:middle;
+}
+
+/* ===========================
+   Pagination
+=========================== */
+
+.pagination{
+    justify-content:center;
+}
+
+/* ===========================
+   Navbar
+=========================== */
+
+.navbar{
+    border-radius:10px;
+}
+
+/* ===========================
+   Alerts
+=========================== */
+
+.alert{
+    border-radius:8px;
+}
+
+/* ===========================
+   Links
+=========================== */
+
+a{
+    text-decoration:none;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+    h2{
+        font-size:24px;
+    }
+
+    .btn{
+        margin-bottom:5px;
+    }
+
+}
